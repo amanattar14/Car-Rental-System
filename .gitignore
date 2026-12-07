@@ -1,0 +1,29 @@
+# Frontend
+frontend/node_modules/
+frontend/build/
+frontend/.env
+frontend/.env.local
+frontend/.env.production.local
+
+# Backend
+backend/target/
+backend/.env
+backend/.env.*
+
+# Secrets
+*.secret
+application-local.properties
+
+# IDE
+.idea/
+.vscode/
+.classpath
+.project
+.settings/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
