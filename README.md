@@ -1,33 +1,33 @@
-🚗 Velora – Car Rental Management System
+# 🚗 Velora – Car Rental Management System
 
-A full-stack Car Rental Management Web Application built using React.js, Java 21, Spring Boot, Spring Security, JWT Authentication, and MySQL.
+A full-stack **Car Rental Management Web Application** built with React.js, Java 21, Spring Boot, Spring Security, JWT Authentication, and MySQL.
 
-Velora provides a convenient platform for customers to explore available cars, view vehicle details, book rental cars, manage bookings, and download booking receipts. Administrators can manage vehicles, monitor bookings, view reports, and manage the car rental operations through an admin dashboard.
-
----
-
-🚀 Project Overview
-
-Velora is designed to simplify the car rental process by providing separate functionalities for customers and administrators.
-
-Main Components
-
-- Frontend: React.js
-- Backend: Java 21 and Spring Boot
-- Database: MySQL
-- Authentication: Spring Security and JWT
-- API Communication: REST APIs using Axios
-- Image Storage: Local File Storage
-- PDF Generation: PDFBox
-- Version Control: Git and GitHub
-
-The application provides a responsive user interface and a secure backend for managing car rental operations.
+Velora makes car rental convenient. Customers can browse available cars, view vehicle details, book rental cars, select payment methods, manage bookings, and download booking receipts. Administrators can manage cars, process bookings, monitor availability, and generate reports.
 
 ---
 
-✨ Key Features
+## 🚀 Project Overview
 
-🔐 Authentication and Security
+Velora provides a platform for customers to rent cars online through a responsive web interface.
+
+### Main Components
+
+- **Frontend:** React.js
+- **Backend:** Java 21 and Spring Boot
+- **Database:** MySQL
+- **Authentication:** Spring Security and JWT
+- **API Communication:** REST APIs using Axios
+- **Image Storage:** Local File Storage
+- **PDF Generation:** Apache PDFBox
+- **Version Control:** Git and GitHub
+
+The application provides separate customer and admin functionality for car rental and booking management.
+
+---
+
+## ✨ Key Features
+
+### 🔐 Authentication and Security
 
 - User Registration and Login
 - JWT-Based Authentication
@@ -38,11 +38,11 @@ The application provides a responsive user interface and a secure backend for ma
 - Authenticated API Requests
 - Forgot Password Functionality
 
-🚘 Customer Module
+### 🚘 Customer Module
 
 Customers can:
 
-- Access the Home Page
+- View the Home Page
 - Register and Log In
 - Browse Available Rental Cars
 - View Car Details
@@ -51,19 +51,18 @@ Customers can:
 - View Booking Information
 - Track Booking Status
 - View My Bookings
-- View Booking Receipts
+- View Booking Details
 - Download PDF Booking Receipts
 - Manage Their Profile
 - Access Customer Dashboard
 
-👨‍💼 Admin Module
+### 👨‍💼 Admin Module
 
 Administrators can:
 
 - Access the Admin Dashboard
 - View Dashboard Statistics
-- Add New Cars
-- Update Car Information
+- Add, Edit, and Manage Cars
 - Upload and Manage Car Images
 - View Available Cars
 - Manage Car Availability
@@ -72,7 +71,7 @@ Administrators can:
 - View Rental Reports
 - Generate and Download PDF Reports
 
-📅 Booking Management
+### 📅 Booking Management
 
 - Car Booking Management
 - Booking Status Tracking
@@ -82,38 +81,38 @@ Administrators can:
 - Booking Receipt Generation
 - PDF Booking Receipt Download
 
-💳 Payment Options
+### 💳 Payment Options
 
 - Online Payment Method
 - Cash Payment Method
 - Payment Method Selection During Booking
 - Payment Information Management
 
-«Note: Payment options and payment verification are different. Actual online payment confirmation requires integration with a trusted payment gateway or a verified payment-processing system.»
+> **Note:** Payment options and payment verification are different. Actual online payment confirmation requires integration with a trusted payment gateway or a verified payment-processing system.
 
-🖼️ Car Image Management
+### 🖼️ Car Image Management
 
 - Upload Car Images
 - Store Images Locally on the Backend
 - Display Uploaded Car Images
 - Manage Car Images Through Admin Operations
 
-🎨 User Interface
+### 🎨 User Interface
 
 - Velora Branding
 - Modern Car Rental Interface
-- Responsive React.js Design
+- Responsive React Interface
+- User-Friendly Navigation
 - Dedicated Admin and Customer Dashboards
 - Car Listing and Details Pages
 - Booking Management Pages
-- User Profile Management
-- User-Friendly Navigation
+- Customer Profile Management
 
 ---
 
-🛠️ Technology Stack
+## 🛠️ Technology Stack
 
-Frontend
+### Frontend
 
 - React.js
 - JavaScript
@@ -122,7 +121,7 @@ Frontend
 - Axios
 - React Router
 
-Backend
+### Backend
 
 - Java 21
 - Spring Boot 3.5.7
@@ -134,11 +133,11 @@ Backend
 - REST APIs
 - Apache PDFBox
 
-Database
+### Database
 
 - MySQL 8
 
-Development Tools
+### Development Tools
 
 - Visual Studio Code
 - Eclipse IDE
@@ -150,67 +149,67 @@ Development Tools
 
 ---
 
-🔄 Application Flow
+## 🔄 Application Flow
 
-Customer Flow
+### Customer Flow
 
-       Guest Home Page
-              |
-              v
-       Login / Register
-              |
-              v
-      Customer Dashboard
-              |
-              v
-       Browse Available Cars
-              |
-              v
-         View Car Details
-              |
-              v
-          Book a Car
-              |
-              v
-       Select Payment Method
-              |
-              v
-       Booking Confirmation
-              |
-              v
-          My Bookings
-              |
-              v
-        Booking Details
-              |
-              v
-       Download PDF Receipt
+```text
+Guest Home Page
+       |
+       v
+Login / Register
+       |
+       v
+Customer Dashboard
+       |
+       v
+Browse Available Cars
+       |
+       v
+View Car Details
+       |
+       v
+Book a Car
+       |
+       v
+Select Payment Method
+       |
+       v
+Booking Confirmation
+       |
+       v
+My Bookings
+       |
+       v
+Booking Details
+       |
+       v
+Download PDF Receipt
+```
 
-Admin Flow
+### Admin Flow
 
-          Admin Login
-               |
-               v
-        Admin Dashboard
-               |
-       +-------+--------+
-       |       |        |
-       v       v        v
-   Manage    Manage   View Reports
-     Cars   Bookings      |
-       |       |          v
-       |       |      Generate PDF
-       |       |
-       +-------+
-           |
-           v
-     Manage Operations
+```text
+Admin Login
+     |
+     v
+Admin Dashboard
+     |
+     +---- Car Management
+     |
+     +---- Booking Management
+     |
+     +---- Reports
+              |
+              v
+           PDF Export
+```
 
 ---
 
-👥 User Roles
+## 👥 User Roles
 
-ADMIN
+### ADMIN
 
 - Access the Admin Dashboard
 - View Dashboard Statistics
@@ -222,7 +221,7 @@ ADMIN
 - View Reports
 - Generate PDF Reports
 
-CUSTOMER
+### CUSTOMER
 
 - Register and Log In
 - Browse Available Cars
@@ -236,43 +235,45 @@ CUSTOMER
 
 ---
 
-🏗️ Project Architecture
+## 🏗️ Project Architecture
 
-Velora follows a full-stack architecture in which the React frontend communicates with the Spring Boot backend through REST APIs.
+Velora uses a full-stack architecture in which the frontend communicates with the backend through REST APIs.
 
-             VELORA CAR RENTAL SYSTEM
-                        |
-                        v
-                React.js Frontend
-                        |
-                   Axios / HTTP
-                        |
-                        v
-              Spring Boot REST APIs
-                        |
-                        v
-              Spring Security + JWT
-                        |
-                        v
-                 Service Layer
-                        |
-                        v
-               Spring Data JPA
-                        |
-                        v
-                  MySQL Database
+```text
+       Velora Car Rental System
+                   |
+                   v
+            React Frontend
+                   |
+              Axios / HTTP
+                   |
+                   v
+          Spring Boot REST API
+                   |
+           Spring Security + JWT
+                   |
+                   v
+              Service Layer
+                   |
+                   v
+             Spring Data JPA
+                   |
+                   v
+              MySQL Database
 
           Backend File Storage
-                        |
-                        v
-                 Car Images
+                   |
+                   v
+                Car Images
+```
 
-The React frontend handles the user interface and API communication. The Spring Boot backend manages authentication, business logic, booking operations, car management, and report generation. MySQL stores application data, while uploaded car images are stored locally on the backend.
+The React frontend handles the user interface and API requests. The Spring Boot backend manages application logic, authentication, authorization, car management, booking operations, and report generation. MySQL stores application data, while uploaded car images are stored locally on the backend.
 
 ---
 
-📂 Project Structure
+## 📂 Project Structure
 
+```text
 Velora/
 │
 ├── backend/
@@ -326,16 +327,17 @@ Velora/
 │
 ├── .gitignore
 └── README.md
+```
 
-«Note: The folder structure above is representative. Your actual package names and subfolders may differ. Update the structure if necessary to match your source code.»
+> **Note:** This is a representative structure. Your actual files and package names may differ. Update the structure if necessary to match your source code.
 
 ---
 
-🗄️ Database Overview
+## 🗄️ Database Overview
 
-Velora uses MySQL to store and manage application information.
+Velora uses MySQL to store and manage application data.
 
-Depending on the implemented backend entities, the database may contain tables for:
+Depending on the implemented backend entities, the database may include tables for:
 
 - Users
 - Cars
@@ -343,66 +345,68 @@ Depending on the implemented backend entities, the database may contain tables f
 - Payments
 - Customer Profiles
 
-The actual database schema, table names, and relationships are defined by the backend entity classes and database configuration.
+The actual database schema and relationships are defined by the backend entity classes and database configuration.
 
 ---
 
-🔌 Backend API
+## 🔌 Backend API
 
-Base URL
+### Base URL
 
+```text
 http://localhost:8080/api
+```
 
-API Modules
+### API Modules
 
-Module| Operations
-Authentication| Registration, login, and password recovery
-Cars| Browse and view car details
-Admin Cars| Add, update, and manage cars
-Bookings| Create and manage bookings
-Customer Bookings| View booking history and details
-Availability| Manage car availability
-Reports| View and generate reports
-PDF| Generate booking receipts and reports
-Profile| Manage customer profile
+| Module | Operations |
+|---|---|
+| Authentication | Registration, login, and password recovery |
+| Cars | Browse and view car details |
+| Admin Cars | Add, update, and manage cars |
+| Bookings | Create and manage bookings |
+| Customer Bookings | View booking history and details |
+| Availability | Manage car availability |
+| Reports | View and generate reports |
+| PDF | Generate booking receipts and reports |
+| Profile | Manage customer profile |
 
-The exact API endpoints depend on the controllers implemented in the backend.
-
----
-
-🔐 JWT Authentication Flow
-
-     User Enters Login Credentials
-                  |
-                  v
-       Frontend Sends Login Request
-                  |
-                  v
-       Backend Validates Credentials
-                  |
-                  v
-          Backend Generates JWT
-                  |
-                  v
-       Frontend Receives JWT Token
-                  |
-                  v
-       Token Added to API Requests
-                  |
-                  v
-       Backend Validates JWT Token
-                  |
-                  v
-         Checks User Authorization
-                  |
-                  v
-        Access Protected Resources
-
-Passwords should be stored as secure hashes. Protected backend endpoints should enforce authentication and the appropriate user roles.
+The exact endpoints depend on the controllers implemented in the backend.
 
 ---
 
-⚙️ Prerequisites
+## 🔐 JWT Authentication Flow
+
+```text
+User Enters Login Credentials
+              |
+              v
+Frontend Sends Login Request
+              |
+              v
+Backend Validates Credentials
+              |
+              v
+Backend Generates JWT
+              |
+              v
+Frontend Receives Authentication Response
+              |
+              v
+Token Added to API Requests
+              |
+              v
+Backend Validates Token
+              |
+              v
+Authorized Access to Protected Resources
+```
+
+Passwords should be stored as secure hashes, and protected backend endpoints should enforce the appropriate role-based permissions.
+
+---
+
+## ⚙️ Prerequisites
 
 Install the following software before running the application:
 
@@ -412,44 +416,56 @@ Install the following software before running the application:
 - Git
 - Visual Studio Code or Eclipse IDE
 
-Verify Installations
+### Verify Installations
 
 Run these commands in your terminal:
 
+```bash
 java -version
 node -v
 npm -v
 git --version
+```
 
 ---
 
-▶️ How to Run the Project
+## ▶️ How to Run the Project
 
-1. Clone the Repository
+### 1. Clone the Repository
 
+```bash
 git clone https://github.com/amanattar14/Car-Rental-System.git
+```
 
 Open the project folder:
 
+```bash
 cd Car-Rental-System
+```
 
-2. Configure MySQL
+### 2. Configure MySQL
 
 Start your MySQL server and create the database matching the name configured in your backend.
 
 For example:
 
+```sql
 CREATE DATABASE car_rental_db;
+```
 
 Use the exact database name specified in:
 
+```text
 backend/src/main/resources/application.properties
+```
 
-3. Configure the Backend
+### 3. Configure the Backend
 
 Open:
 
+```text
 backend/src/main/resources/application.properties
+```
 
 Configure the following settings according to your local environment:
 
@@ -460,131 +476,139 @@ Configure the following settings according to your local environment:
 - Frontend allowed origin
 - File upload directory
 
-Important: Never upload actual database passwords, private environment variables, or production JWT secrets to GitHub.
+**Important:** Do not upload actual database passwords, private environment variables, or production JWT secrets to GitHub.
 
-4. Start the Spring Boot Backend
+### 4. Start the Spring Boot Backend
 
-Open a terminal in the project root:
+Open a terminal in VS Code:
 
+```bat
 cd backend
+```
 
 If Maven Wrapper is available:
 
+```bat
 mvnw.cmd spring-boot:run
+```
 
-If Maven is installed separately:
+If Maven is installed separately, use:
 
+```bash
 mvn spring-boot:run
+```
 
 Alternatively, open the backend project in Eclipse and run the Spring Boot application.
 
 The backend commonly runs at:
 
-"http://localhost:8080" (http://localhost:8080)
+[http://localhost:8080](http://localhost:8080)
 
 Check the startup logs to confirm that the application and MySQL connection started successfully.
 
-5. Start the React Frontend
+### 5. Start the React Frontend
 
-Open a second terminal in the project root:
+Open a second terminal in VS Code:
 
+```bash
 cd frontend
 npm install
 npm start
+```
 
-The React frontend commonly runs at:
+If the frontend uses Create React App, it commonly runs at:
 
-"http://localhost:3000" (http://localhost:3000)
+[http://localhost:3000](http://localhost:3000)
 
-Check the frontend API configuration to ensure it points to the correct backend URL.
+Check `frontend/src/services/api.js` to ensure the frontend API URL matches your backend configuration.
 
 Keep both terminals running while using the application.
 
 ---
 
-📸 Application Screenshots
+## 📸 Application Screenshots
 
-The following screenshots demonstrate the main features and pages of the Velora Car Rental Management System.
+The screenshots below demonstrate the main features and pages of the Velora Car Rental Management System.
 
-1. Home Page
+### 1. Home Page
 
-"Velora Home Page" (./screenshot/01.Home_Page.jpeg)
+![Velora Home Page](./screenshot/01.Home_Page.jpeg)
 
-2. Registration Page
+### 2. Registration Page
 
-"Velora Registration Page" (./screenshot/02.Register_Page.jpeg)
+![Velora Registration Page](./screenshot/02.Register_Page.jpeg)
 
-3. Login Page
+### 3. Login Page
 
-"Velora Login Page" (./screenshot/03.Login_Page.jpeg)
+![Velora Login Page](./screenshot/03.Login_Page.jpeg)
 
-4. Forgot Password
+### 4. Forgot Password
 
-"Velora Forgot Password" (./screenshot/04.Forgot_Password.jpeg)
+![Velora Forgot Password](./screenshot/04.Forgot_Password.jpeg)
 
-5. Admin Dashboard
+### 5. Admin Dashboard
 
-"Velora Admin Dashboard" (./screenshot/05.Admin_Dashboard.jpeg)
+![Velora Admin Dashboard](./screenshot/05.Admin_Dashboard.jpeg)
 
-6. Admin Car Management
+### 6. Admin Car Management
 
-"Velora Admin Cars" (./screenshot/06.Admin_Cars.jpeg)
+![Velora Admin Cars](./screenshot/06.Admin_Cars.jpeg)
 
-7. Admin Bookings
+### 7. Admin Bookings
 
-"Velora Admin Bookings" (./screenshot/07.Admin_Bookings.jpeg)
+![Velora Admin Bookings](./screenshot/07.Admin_Bookings.jpeg)
 
-8. Admin Reports
+### 8. Admin Reports
 
-"Velora Admin Reports" (./screenshot/08.Admin_Reports.jpeg)
+![Velora Admin Reports](./screenshot/08.Admin_Reports.jpeg)
 
-9. PDF Report
+### 9. PDF Report
 
-"Velora PDF Report" (./screenshot/09.Report_Pdf.jpeg)
+![Velora PDF Report](./screenshot/09.Report_Pdf.jpeg)
 
-10. Customer Dashboard
+### 10. Customer Dashboard
 
-"Velora Customer Dashboard" (./screenshot/10.Customer_Dashboard.jpeg)
+![Velora Customer Dashboard](./screenshot/10.Customer_Dashboard.jpeg)
 
-11. Customer Cars
+### 11. Customer Cars
 
-"Velora Customer Cars" (./screenshot/11.Customer_Cars.jpeg)
+![Velora Customer Cars](./screenshot/11.Customer_Cars.jpeg)
 
-12. Car Details
+### 12. Car Details
 
-"Velora Car Details" (./screenshot/12.View_Details.jpeg)
+![Velora Car Details](./screenshot/12.View_Details.jpeg)
 
-13. Book a Car
+### 13. Book a Car
 
-"Velora Book a Car" (./screenshot/13.Book_Car.jpeg)
+![Velora Book a Car](./screenshot/13.Book_Car.jpeg)
 
-14. My Bookings
+### 14. My Bookings
 
-"Velora My Bookings" (./screenshot/14.My_Bookings.jpeg)
+![Velora My Bookings](./screenshot/14.My_Bookings.jpeg)
 
-15. Booking Receipt
+### 15. Booking Receipt
 
-"Velora Booking Receipt" (./screenshot/15.Booking_Receipt.png)
+![Velora Booking Receipt](./screenshot/15.Booking_Receipt.png)
 
-16. My Profile
+### 16. My Profile
 
-"Velora My Profile" (./screenshot/16.My_Profile.jpeg)
+![Velora My Profile](./screenshot/16.My_Profile.jpeg)
 
 ---
 
-🔒 Security Notes
+## 🔒 Security Notes
 
-- Do not commit database passwords or JWT secrets.
-- Keep private environment files out of GitHub.
-- Validate incoming requests on the backend.
-- Restrict administrator operations to authorized users.
+- Do not commit database passwords, JWT secrets, or private environment files.
+- Keep generated build folders and dependency folders out of Git where appropriate.
+- Validate incoming data on the backend.
+- Restrict admin operations to authorized administrators.
 - Use secure password hashing.
 - Validate uploaded image files.
 - Configure HTTPS and production security settings before deployment.
 
 ---
 
-🚀 Future Enhancements
+## 🚀 Future Enhancements
 
 - Integration with a Trusted Online Payment Gateway
 - Automatic Online Payment Verification
@@ -600,16 +624,18 @@ The following screenshots demonstrate the main features and pages of the Velora 
 
 ---
 
-👨‍💻 Author
+## 👨‍💻 Author
 
-Java Full Stack Developer
+**Aman Attar**
 
-Technologies: React.js | Java 21 | Spring Boot | Spring Security | JWT | MySQL
+**Java Full Stack Developer**
+
+**Technologies:** React.js | Java 21 | Spring Boot | Spring Security | JWT | MySQL
 
 ---
 
-⭐ Support
+## ⭐ Support
 
 If you find Velora interesting, consider starring the repository on GitHub.
 
-Thank you for checking out Velora – Car Rental Management System!
+Thank you for checking out **Velora – Car Rental Management System!**
